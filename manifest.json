@@ -1,0 +1,32 @@
+{
+  "manifest_version": 2,
+  "name": "Paramount+ Spoiler Blocker",
+  "version": "1.0",
+  "description": "Hide thumbnails and descriptions for unwatched episodes on Paramount+",
+  
+  "permissions": [
+    "activeTab",
+    "*://*.paramountplus.com/*"
+  ],
+  
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.paramountplus.com/*"
+      ],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_end"
+    }
+  ],
+  
+  "web_accessible_resources": [
+    "styles.css"
+  ],
+  
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
